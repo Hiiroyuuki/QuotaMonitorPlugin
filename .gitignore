@@ -1,0 +1,18 @@
+# Build output
+*.dll
+*.exe
+libwinpthread-1.dll
+
+# Test config
+testcfg
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini

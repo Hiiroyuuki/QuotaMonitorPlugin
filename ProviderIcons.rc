@@ -1,0 +1,10 @@
+#include "resource.h"
+
+IDR_ICON_CLAUDE   RCDATA "assets/provider-icons/claude.png"
+IDR_ICON_OPENAI   RCDATA "assets/provider-icons/openai.png"
+IDR_ICON_DEEPSEEK RCDATA "assets/provider-icons/deepseek.png"
+IDR_ICON_MINIMAX  RCDATA "assets/provider-icons/minimax.png"
+IDR_ICON_GLM      RCDATA "assets/provider-icons/glm.png"
+IDR_ICON_MIMO     RCDATA "assets/provider-icons/mimo.png"
+IDR_ICON_GEMINI   RCDATA "assets/provider-icons/gemini.png"
+IDR_ICON_KIMI     RCDATA "assets/provider-icons/kimi.png"
